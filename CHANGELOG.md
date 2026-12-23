@@ -1,5 +1,14 @@
 # Release Notes
 
+## v4.1.1 - 2026-12-23
+
+### What's Changed
+
+* ci: test on PHP 8.6 by [@techmahedy](https://github.com/techmahedy) in https://github.com/doppar/airbend/pull/29
+* Register the launcher for package discovery by [@techmahedy](https://github.com/techmahedy) in https://github.com/doppar/airbend/pull/30
+
+**Full Changelog**: https://github.com/doppar/airbend/compare/v4.1.0...v4.1.1
+
 ## v4.1.0 - 2026-10-03
 
 ### What's Changed
@@ -79,7 +88,7 @@
 * writing some unit test by [@techmahedy](https://github.com/techmahedy) in https://github.com/doppar/airbend/pull/14
 * configuration file updated by [@techmahedy](https://github.com/techmahedy) in https://github.com/doppar/airbend/pull/15
 * airbend config file reorganize by [@techmahedy](https://github.com/techmahedy) in https://github.com/doppar/airbend/pull/16
-* [fix] the duplicate resubscribe channel issue by [@techmahedy](https://github.com/techmahedy) in https://github.com/doppar/airbend/pull/17
+* \[fix\] the duplicate resubscribe channel issue by [@techmahedy](https://github.com/techmahedy) in https://github.com/doppar/airbend/pull/17
 * readme and composer.json updated by [@techmahedy](https://github.com/techmahedy) in https://github.com/doppar/airbend/pull/18
 
 ### New Contributors
